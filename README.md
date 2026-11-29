@@ -170,4 +170,4 @@ Made with love, technical resentment, linguistic violence against JavaScript, an
 
 **Fuck JavaScript. Long live Teto.**
 
-重音テト、愛してる。
+重音テト、愛してる。 
