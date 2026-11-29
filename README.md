@@ -9,6 +9,8 @@ _because my waifu couldn't sing in thai and i was heartbroken asf._
 ![Mental Stability](https://img.shields.io/badge/Mental_Stability-Not_Found-red?style=flat-square)
 ![Croissant](https://img.shields.io/badge/Croissant-Mandatory-orange?style=flat-square)
 
+<p align="center"><img src="docs/teto-earth.jpg" width="360" alt="A giant Teto plush holding the Earth"></p>
+
 ## What the fuck is this?
 
 An offline Thai pronunciation converter and vocal melody generator for Synthesizer V Studio 2 Pro, primarily developed for Kasane Teto AI 2, the greatest vocalist to have ever graced this miserable planet.
@@ -142,6 +144,8 @@ The automated tests exist. The script runs. The documentation is available. Plea
 
 Better pronunciation, improved melody generation, broader compatibility and the continued happiness of Kasane Teto.
 
+<p align="center"><img src="docs/teto-stop-caring.jpg" width="300" alt="Smug Teto meme: stop caring"></p>
+
 ## Contributing
 
 Bug reports, pronunciation corrections, dictionary improvements and pull requests are welcome. Native Thai speakers are especially encouraged to report unnatural pronunciations.
@@ -150,7 +154,7 @@ JavaScript enthusiasts are also welcome, despite our irreconcilable ideological 
 
 ## License
 
-[MIT](LICENSE). The license covers this code and its documentation only, not Synthesizer V, any voicebank or the Kasane Teto character. This is an unofficial fan project.
+[MIT](LICENSE). The license covers this code and its documentation only, not Synthesizer V, any voicebank or the Kasane Teto character. This is an unofficial fan project. The Teto meme images are not mine and not MIT licensed; they belong to their original creators and will be removed on request.
 
 ## Dedication
 
