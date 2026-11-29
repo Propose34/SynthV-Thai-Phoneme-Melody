@@ -1,0 +1,5 @@
+node_modules/
+*.svp
+*.wav
+*.mp3
+*.log
