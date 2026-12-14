@@ -1,6 +1,6 @@
 # SynthV Thai Phoneme & Melody
 
-**English** | [ภาษาไทย ⚠️ มีคำหยาบ](README.th.md)
+**English** |
 
 _because my waifu couldn't sing in thai and i was heartbroken asf._
 
